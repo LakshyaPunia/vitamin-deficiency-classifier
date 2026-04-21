@@ -1,0 +1,24 @@
+# Personal editor / tool config
+.claude/
+
+# Generated data splits from Preparation notebook (regenerated on run)
+36106/assignment/AT2/data/X_train.csv
+36106/assignment/AT2/data/X_val.csv
+36106/assignment/AT2/data/X_test.csv
+36106/assignment/AT2/data/y_train.csv
+36106/assignment/AT2/data/y_val.csv
+36106/assignment/AT2/data/y_test.csv
+
+# Generated metadata from experiments
+36106/assignment/AT2/data/experiment_*_*.json
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
